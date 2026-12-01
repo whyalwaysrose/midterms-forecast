@@ -2,6 +2,18 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-11-30
+
+No new polling since 2026-11-29. Democratic chances of Senate control hold at 75.3%.
+
+**Races that moved** (2 of 35):
+
+  - **Louisiana** — Democratic win probability 14.8% → 15.8% (+1.0 pts); projected margin R+10.1 → R+10.3 (-0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **Kentucky** — Democratic win probability 3.3% → 3.4% (+0.1 pts); projected margin R+18.0 → R+17.7 (+0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-11-29
 
 No new polling since 2026-11-28. Democratic chances of Senate control hold at 75.2%.

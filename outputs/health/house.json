@@ -1,13 +1,13 @@
 {
  "chamber": "house",
- "run_date": "2026-11-30",
+ "run_date": "2026-12-02",
  "ok": true,
  "metrics": {
   "races_total": 435,
   "races_with_polls": 79,
   "races_blocked_by_roster": 2,
-  "race_polls": 145,
-  "national_polls": 377,
+  "race_polls": 144,
+  "national_polls": 374,
   "feed_records": {
    "us-senator": 0,
    "us-representative": 192,
@@ -16,9 +16,9 @@
   },
   "rejections": {
    "no single D-vs-R matchup": 1072,
-   "older than max_age_days": 168,
-   "pollster banned by 538: Big Data Poll": 14,
-   "repeat readings of a survey already counted": 13
+   "older than max_age_days": 174,
+   "pollster banned by 538: Big Data Poll": 13,
+   "repeat readings of a survey already counted": 12
   },
   "unresolved_name_races": 18
  },
@@ -38,9 +38,9 @@
   {
    "name": "race_polls_used",
    "ok": true,
-   "detail": "145 race polls from us-representative",
+   "detail": "144 race polls from us-representative",
    "guards": "a chamber-blind default feeding the Senate's polls to the House",
-   "value": 145
+   "value": 144
   },
   {
    "name": "roster_reads_the_feed",
@@ -70,10 +70,10 @@
   {
    "name": "roster_is_fresh",
    "ok": true,
-   "detail": "roster built 2026-11-30 (0 days ago; limit 7)",
+   "detail": "roster built 2026-12-02 (0 days ago; limit 7)",
    "guards": "the rebuild step failing quietly and the roster re-staling",
    "value": {
-    "built": "2026-11-30",
+    "built": "2026-12-02",
     "age_days": 0
    }
   },

@@ -2,6 +2,16 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-03
+
+No new polling since 2026-12-02. Democratic chances of Senate control hold at 74.8%.
+
+**Races that moved** (1 of 35):
+
+  - **Mississippi** — Democratic win probability 17.3% → 16.3% (-1.0 pts); projected margin R+5.9 → R+6.1 (-0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-12-02
 
 No new polling since 2026-11-30. Democratic chances of Senate control hold at 75.1%.

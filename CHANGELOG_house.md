@@ -2,6 +2,36 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-03
+
+No new polling since 2026-12-02. Democratic chances of House control hold at 81.0%.
+
+**National environment.** The generic ballot moved D+9.1 → D+9.0 (-0.1). Because every race is geared to the national environment by its own elasticity, this shifts all 435 contests together, not just the ones with new polls.
+
+**Races that moved** (42 of 435):
+
+  - **MD-01** — Democratic win probability 18.6% → 17.0% (-1.6 pts); projected margin R+9.7 → R+9.7 (-0.0). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **NJ-07** — Democratic win probability 67.2% → 65.6% (-1.6 pts); projected margin D+3.4 → D+3.1 (-0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **IN-01** — Democratic win probability 85.0% → 86.5% (+1.5 pts); projected margin D+11.2 → D+11.2 (-0.0). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **CO-08** — Democratic win probability 65.2% → 63.8% (-1.4 pts); projected margin D+4.1 → D+3.6 (-0.4). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **NJ-06** — Democratic win probability 90.0% → 88.6% (-1.4 pts); projected margin D+13.2 → D+12.9 (-0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **SC-01** — Democratic win probability 51.9% → 50.7% (-1.2 pts); projected margin D+0.3 → D+0.1 (-0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **AZ-01** — Democratic win probability 71.7% → 70.5% (-1.2 pts); projected margin D+3.8 → D+3.6 (-0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **TX-06** — Democratic win probability 10.7% → 9.6% (-1.1 pts); projected margin R+13.3 → R+13.5 (-0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **NY-23** — Democratic win probability 11.3% → 12.5% (+1.1 pts); projected margin R+12.6 → R+12.5 (+0.1). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **MD-06** — Democratic win probability 89.1% → 88.0% (-1.1 pts); projected margin D+12.5 → D+12.4 (-0.1). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-12-02
 
 No new polling since 2026-11-30. Democratic chances of House control hold at 81.4%.

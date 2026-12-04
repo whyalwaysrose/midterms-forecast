@@ -1,6 +1,6 @@
 {
  "chamber": "house",
- "run_date": "2026-12-03",
+ "run_date": "2026-12-04",
  "ok": true,
  "metrics": {
   "races_total": 435,
@@ -12,10 +12,10 @@
    "us-senator": 0,
    "us-representative": 192,
    "generic-ballot": 548,
-   "approval": 2969
+   "approval": 2977
   },
   "rejections": {
-   "no single D-vs-R matchup": 1072,
+   "no single D-vs-R matchup": 1079,
    "older than max_age_days": 177,
    "pollster banned by 538: Big Data Poll": 13,
    "repeat readings of a survey already counted": 12
@@ -32,7 +32,7 @@
     "us-senator": 0,
     "us-representative": 192,
     "generic-ballot": 548,
-    "approval": 2969
+    "approval": 2977
    }
   },
   {
@@ -70,10 +70,10 @@
   {
    "name": "roster_is_fresh",
    "ok": true,
-   "detail": "roster built 2026-12-03 (0 days ago; limit 7)",
+   "detail": "roster built 2026-12-04 (0 days ago; limit 7)",
    "guards": "the rebuild step failing quietly and the roster re-staling",
    "value": {
-    "built": "2026-12-03",
+    "built": "2026-12-04",
     "age_days": 0
    }
   },

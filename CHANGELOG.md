@@ -2,6 +2,16 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-05
+
+No new polling since 2026-12-04. Democratic chances of Senate control hold at 74.8%.
+
+**Races that moved** (1 of 35):
+
+  - **South Dakota** — Democratic win probability 2.6% → 2.5% (-0.1 pts); projected margin R+20.1 → R+20.4 (-0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-12-04
 
 No new polling since 2026-12-03. Democratic chances of Senate control hold at 74.7%.

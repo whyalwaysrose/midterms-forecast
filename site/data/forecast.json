@@ -1,12 +1,12 @@
 {
  "schema_version": 5,
  "model_fingerprint": "d054cd323ebb",
- "run_date": "2026-12-05",
- "generated_at": "2026-12-05T19:06:08+00:00",
+ "run_date": "2026-12-06",
+ "generated_at": "2026-12-06T19:03:56+00:00",
  "cycle": 2026,
  "chamber": "senate",
  "election_date": "2026-11-03",
- "days_to_election": -32,
+ "days_to_election": -33,
  "data_source": {
   "name": "VoteHub Polling API",
   "url": "https://votehub.com/polls/api/",
@@ -18994,7 +18994,7 @@
  "markets": {
   "source": "Polymarket",
   "source_url": "https://polymarket.com",
-  "fetched_at": "2026-12-05T19:04:32+00:00",
+  "fetched_at": "2026-12-06T19:02:27+00:00",
   "note": "Shown for contrast only. Market prices are never an input to this model: traders read forecasts, so using them would be circular.",
   "events": [
    {

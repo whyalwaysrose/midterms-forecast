@@ -1,7 +1,7 @@
-19:27:30 WARNING midterms.data.results: house: seats fields sum to 433, not 435 -- rejected
-19:27:30 INFO    midterms.data.results: house: no usable seat totals yet at https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
-19:27:31 INFO    midterms.data.results: house: 435 district rows, 433 with a called winner
-19:27:31 INFO    midterms.data.results: house: 433 districts called at 2026 United States House of Representatives elections
+19:23:32 WARNING midterms.data.results: house: seats fields sum to 433, not 435 -- rejected
+19:23:32 INFO    midterms.data.results: house: no usable seat totals yet at https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
+19:23:32 INFO    midterms.data.results: house: 435 district rows, 433 with a called winner
+19:23:32 INFO    midterms.data.results: house: 433 districts called at 2026 United States House of Representatives elections
 ==========================================================================
   SCORING THE HOUSE FORECAST OF 2026-11-03
 ==========================================================================

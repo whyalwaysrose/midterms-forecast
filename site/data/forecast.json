@@ -2,7 +2,7 @@
  "schema_version": 5,
  "model_fingerprint": "d054cd323ebb",
  "run_date": "2026-12-08",
- "generated_at": "2026-12-08T00:20:43+00:00",
+ "generated_at": "2026-12-08T22:14:11+00:00",
  "cycle": 2026,
  "chamber": "senate",
  "election_date": "2026-11-03",
@@ -18990,7 +18990,7 @@
  "markets": {
   "source": "Polymarket",
   "source_url": "https://polymarket.com",
-  "fetched_at": "2026-12-08T00:19:10+00:00",
+  "fetched_at": "2026-12-08T22:12:40+00:00",
   "note": "Shown for contrast only. Market prices are never an input to this model: traders read forecasts, so using them would be circular.",
   "events": [
    {

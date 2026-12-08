@@ -2,6 +2,35 @@
  "schema_version": 2,
  "entries": [
   {
+   "run_date": "2026-12-08",
+   "previous_run_date": "2026-12-06",
+   "headline": "No new polling since 2026-12-06. Democratic chances of Senate control hold at 75.0%.",
+   "body": [
+    "**Races that moved** (1 of 35):",
+    "",
+    "  - **Colorado** \u2014 Democratic win probability 96.8% \u2192 97.3% (+0.5 pts); projected margin D+18.8 \u2192 D+19.2 (+0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.",
+    ""
+   ],
+   "new_poll_count": 0,
+   "race_changes": [
+    {
+     "race_id": "senate-2026-CO",
+     "name": "Colorado",
+     "prob_before": 0.9677,
+     "prob_after": 0.9727,
+     "prob_delta": 0.0050000000000000044,
+     "margin_before": 18.84,
+     "margin_after": 19.16,
+     "margin_delta": 0.3200000000000003,
+     "new_poll_count": 0,
+     "new_polls": [],
+     "newly_usable_count": 0,
+     "newly_usable": []
+    }
+   ],
+   "markdown": "## 2026-12-08\n\nNo new polling since 2026-12-06. Democratic chances of Senate control hold at 75.0%.\n\n**Races that moved** (1 of 35):\n\n  - **Colorado** \u2014 Democratic win probability 96.8% \u2192 97.3% (+0.5 pts); projected margin D+18.8 \u2192 D+19.2 (+0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.\n"
+  },
+  {
    "run_date": "2026-12-06",
    "previous_run_date": "2026-12-05",
    "headline": "No new polling since 2026-12-05. Democratic chances of Senate control hold at 74.8%.",

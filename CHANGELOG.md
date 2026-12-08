@@ -2,6 +2,16 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-08
+
+No new polling since 2026-12-06. Democratic chances of Senate control hold at 75.0%.
+
+**Races that moved** (1 of 35):
+
+  - **Colorado** — Democratic win probability 96.8% → 97.3% (+0.5 pts); projected margin D+18.8 → D+19.2 (+0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-12-06
 
 No new polling since 2026-12-05. Democratic chances of Senate control hold at 74.8%.

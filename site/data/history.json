@@ -20350,6 +20350,191 @@
      "poll_count": 2
     }
    }
+  },
+  {
+   "run_date": "2026-12-10",
+   "dem_control_prob": 0.7461,
+   "dem_seats_mean": 53.13,
+   "dem_seats_median": 54,
+   "generic_ballot_dem_margin": 8.86,
+   "n_race_polls": 339,
+   "races": {
+    "senate-2026-AL": {
+     "dem_win_prob": 0.0008,
+     "margin_p50": -17.87,
+     "poll_count": 5
+    },
+    "senate-2026-AK": {
+     "dem_win_prob": 0.6274,
+     "margin_p50": 1.77,
+     "poll_count": 16
+    },
+    "senate-2026-AR": {
+     "dem_win_prob": 0.0045,
+     "margin_p50": -14.72,
+     "poll_count": 5
+    },
+    "senate-2026-FL": {
+     "dem_win_prob": 0.1519,
+     "margin_p50": -5.44,
+     "poll_count": 19
+    },
+    "senate-2026-ID": {
+     "dem_win_prob": 0.0298,
+     "margin_p50": -14.34,
+     "poll_count": 1
+    },
+    "senate-2026-IA": {
+     "dem_win_prob": 0.5584,
+     "margin_p50": 0.8,
+     "poll_count": 27
+    },
+    "senate-2026-KS": {
+     "dem_win_prob": 0.7344,
+     "margin_p50": 3.33,
+     "poll_count": 8
+    },
+    "senate-2026-KY": {
+     "dem_win_prob": 0.0345,
+     "margin_p50": -18.11,
+     "poll_count": 0
+    },
+    "senate-2026-LA": {
+     "dem_win_prob": 0.1443,
+     "margin_p50": -10.73,
+     "poll_count": 0
+    },
+    "senate-2026-ME": {
+     "dem_win_prob": 0.7366,
+     "margin_p50": 3.4,
+     "poll_count": 20
+    },
+    "senate-2026-MS": {
+     "dem_win_prob": 0.1621,
+     "margin_p50": -6.17,
+     "poll_count": 2
+    },
+    "senate-2026-MT": {
+     "dem_win_prob": 0.1569,
+     "margin_p50": -9.87,
+     "poll_count": 0
+    },
+    "senate-2026-NE": {
+     "dem_win_prob": 0.3984,
+     "margin_p50": -1.43,
+     "poll_count": 4
+    },
+    "senate-2026-NC": {
+     "dem_win_prob": 0.9839,
+     "margin_p50": 11.31,
+     "poll_count": 39
+    },
+    "senate-2026-OH": {
+     "dem_win_prob": 0.7987,
+     "margin_p50": 4.37,
+     "poll_count": 28
+    },
+    "senate-2026-OK": {
+     "dem_win_prob": 0.0111,
+     "margin_p50": -22.77,
+     "poll_count": 0
+    },
+    "senate-2026-SC": {
+     "dem_win_prob": 0.5024,
+     "margin_p50": 0.04,
+     "poll_count": 5
+    },
+    "senate-2026-SD": {
+     "dem_win_prob": 0.0205,
+     "margin_p50": -20.16,
+     "poll_count": 0
+    },
+    "senate-2026-TN": {
+     "dem_win_prob": 0.0014,
+     "margin_p50": -20.34,
+     "poll_count": 1
+    },
+    "senate-2026-TX": {
+     "dem_win_prob": 0.7176,
+     "margin_p50": 2.99,
+     "poll_count": 51
+    },
+    "senate-2026-WV": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -34.34,
+     "poll_count": 0
+    },
+    "senate-2026-WY": {
+     "dem_win_prob": 0.0003,
+     "margin_p50": -36.87,
+     "poll_count": 0
+    },
+    "senate-2026-CO": {
+     "dem_win_prob": 0.9709,
+     "margin_p50": 18.83,
+     "poll_count": 0
+    },
+    "senate-2026-DE": {
+     "dem_win_prob": 0.9902,
+     "margin_p50": 23.28,
+     "poll_count": 0
+    },
+    "senate-2026-GA": {
+     "dem_win_prob": 0.9624,
+     "margin_p50": 9.49,
+     "poll_count": 12
+    },
+    "senate-2026-IL": {
+     "dem_win_prob": 0.9922,
+     "margin_p50": 14.26,
+     "poll_count": 3
+    },
+    "senate-2026-MA": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 29.06,
+     "poll_count": 13
+    },
+    "senate-2026-MI": {
+     "dem_win_prob": 0.8029,
+     "margin_p50": 4.44,
+     "poll_count": 45
+    },
+    "senate-2026-MN": {
+     "dem_win_prob": 0.7675,
+     "margin_p50": 4.01,
+     "poll_count": 8
+    },
+    "senate-2026-NH": {
+     "dem_win_prob": 0.9456,
+     "margin_p50": 8.6,
+     "poll_count": 18
+    },
+    "senate-2026-NJ": {
+     "dem_win_prob": 0.9478,
+     "margin_p50": 16.06,
+     "poll_count": 0
+    },
+    "senate-2026-NM": {
+     "dem_win_prob": 0.9984,
+     "margin_p50": 18.06,
+     "poll_count": 2
+    },
+    "senate-2026-OR": {
+     "dem_win_prob": 0.9772,
+     "margin_p50": 20.49,
+     "poll_count": 0
+    },
+    "senate-2026-RI": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 25.99,
+     "poll_count": 5
+    },
+    "senate-2026-VA": {
+     "dem_win_prob": 0.999,
+     "margin_p50": 19.37,
+     "poll_count": 2
+    }
+   }
   }
  ]
 }

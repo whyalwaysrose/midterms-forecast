@@ -1,4 +1,4 @@
-01:36:56 INFO    midterms.data.results: senate: 35 race rows, 35 with a called winner
+04:30:27 INFO    midterms.data.results: senate: 35 race rows, 35 with a called winner
 ==========================================================================
   SCORING THE SENATE FORECAST OF 2026-11-03
 ==========================================================================

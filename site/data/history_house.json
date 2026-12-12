@@ -229425,6 +229425,2191 @@
      "poll_count": 0
     }
    }
+  },
+  {
+   "run_date": "2026-12-12",
+   "dem_control_prob": 0.8029,
+   "dem_seats_mean": 247.92,
+   "dem_seats_median": 247,
+   "generic_ballot_dem_margin": 8.83,
+   "n_race_polls": 144,
+   "races": {
+    "house-2026-AK-01": {
+     "dem_win_prob": 0.3703,
+     "margin_p50": -3.33,
+     "poll_count": 0
+    },
+    "house-2026-AL-01": {
+     "dem_win_prob": 0.0045,
+     "margin_p50": -29.94,
+     "poll_count": 0
+    },
+    "house-2026-AL-02": {
+     "dem_win_prob": 0.4082,
+     "margin_p50": -1.64,
+     "poll_count": 1
+    },
+    "house-2026-AL-03": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -42.09,
+     "poll_count": 0
+    },
+    "house-2026-AL-04": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -63.08,
+     "poll_count": 0
+    },
+    "house-2026-AL-05": {
+     "dem_win_prob": 0.023,
+     "margin_p50": -21.6,
+     "poll_count": 0
+    },
+    "house-2026-AL-06": {
+     "dem_win_prob": 0.0037,
+     "margin_p50": -28.46,
+     "poll_count": 0
+    },
+    "house-2026-AL-07": {
+     "dem_win_prob": 0.9854,
+     "margin_p50": 23.66,
+     "poll_count": 0
+    },
+    "house-2026-AR-01": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -41.1,
+     "poll_count": 0
+    },
+    "house-2026-AR-02": {
+     "dem_win_prob": 0.5436,
+     "margin_p50": 0.78,
+     "poll_count": 2
+    },
+    "house-2026-AR-03": {
+     "dem_win_prob": 0.0636,
+     "margin_p50": -16.58,
+     "poll_count": 0
+    },
+    "house-2026-AR-04": {
+     "dem_win_prob": 0.0008,
+     "margin_p50": -34.96,
+     "poll_count": 0
+    },
+    "house-2026-AZ-01": {
+     "dem_win_prob": 0.705,
+     "margin_p50": 3.6,
+     "poll_count": 2
+    },
+    "house-2026-AZ-02": {
+     "dem_win_prob": 0.4163,
+     "margin_p50": -1.59,
+     "poll_count": 1
+    },
+    "house-2026-AZ-03": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 42.52,
+     "poll_count": 0
+    },
+    "house-2026-AZ-04": {
+     "dem_win_prob": 0.9379,
+     "margin_p50": 15.65,
+     "poll_count": 0
+    },
+    "house-2026-AZ-05": {
+     "dem_win_prob": 0.1826,
+     "margin_p50": -9.86,
+     "poll_count": 0
+    },
+    "house-2026-AZ-06": {
+     "dem_win_prob": 0.7654,
+     "margin_p50": 5.28,
+     "poll_count": 2
+    },
+    "house-2026-AZ-07": {
+     "dem_win_prob": 0.9976,
+     "margin_p50": 29.11,
+     "poll_count": 0
+    },
+    "house-2026-AZ-08": {
+     "dem_win_prob": 0.2847,
+     "margin_p50": -5.94,
+     "poll_count": 0
+    },
+    "house-2026-AZ-09": {
+     "dem_win_prob": 0.0208,
+     "margin_p50": -21.75,
+     "poll_count": 0
+    },
+    "house-2026-CA-01": {
+     "dem_win_prob": 0.9774,
+     "margin_p50": 14.49,
+     "poll_count": 1
+    },
+    "house-2026-CA-02": {
+     "dem_win_prob": 0.9987,
+     "margin_p50": 31.75,
+     "poll_count": 0
+    },
+    "house-2026-CA-03": {
+     "dem_win_prob": 0.9302,
+     "margin_p50": 15.44,
+     "poll_count": 0
+    },
+    "house-2026-CA-04": {
+     "dem_win_prob": 0.9793,
+     "margin_p50": 22.07,
+     "poll_count": 0
+    },
+    "house-2026-CA-05": {
+     "dem_win_prob": 0.1568,
+     "margin_p50": -10.75,
+     "poll_count": 0
+    },
+    "house-2026-CA-06": {
+     "dem_win_prob": 0.9096,
+     "margin_p50": 14.26,
+     "poll_count": 0
+    },
+    "house-2026-CA-07": {
+     "dem_win_prob": 0.9765,
+     "margin_p50": 20.8,
+     "poll_count": 0
+    },
+    "house-2026-CA-08": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 38.66,
+     "poll_count": 0
+    },
+    "house-2026-CA-09": {
+     "dem_win_prob": 0.9696,
+     "margin_p50": 19.51,
+     "poll_count": 0
+    },
+    "house-2026-CA-10": {
+     "dem_win_prob": 0.9998,
+     "margin_p50": 38.37,
+     "poll_count": 0
+    },
+    "house-2026-CA-11": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 71.08,
+     "poll_count": 0
+    },
+    "house-2026-CA-12": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 77.94,
+     "poll_count": 0
+    },
+    "house-2026-CA-13": {
+     "dem_win_prob": 0.8589,
+     "margin_p50": 11.06,
+     "poll_count": 0
+    },
+    "house-2026-CA-14": {
+     "dem_win_prob": 0.9994,
+     "margin_p50": 36.65,
+     "poll_count": 0
+    },
+    "house-2026-CA-15": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 50.86,
+     "poll_count": 0
+    },
+    "house-2026-CA-16": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 51.12,
+     "poll_count": 0
+    },
+    "house-2026-CA-17": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 42.87,
+     "poll_count": 0
+    },
+    "house-2026-CA-18": {
+     "dem_win_prob": 0.9996,
+     "margin_p50": 34.4,
+     "poll_count": 0
+    },
+    "house-2026-CA-19": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 38.79,
+     "poll_count": 0
+    },
+    "house-2026-CA-20": {
+     "dem_win_prob": 0.0132,
+     "margin_p50": -23.63,
+     "poll_count": 0
+    },
+    "house-2026-CA-21": {
+     "dem_win_prob": 0.9284,
+     "margin_p50": 15.27,
+     "poll_count": 0
+    },
+    "house-2026-CA-22": {
+     "dem_win_prob": 0.8752,
+     "margin_p50": 7.86,
+     "poll_count": 2
+    },
+    "house-2026-CA-23": {
+     "dem_win_prob": 0.1882,
+     "margin_p50": -9.54,
+     "poll_count": 0
+    },
+    "house-2026-CA-24": {
+     "dem_win_prob": 0.9992,
+     "margin_p50": 32.03,
+     "poll_count": 0
+    },
+    "house-2026-CA-25": {
+     "dem_win_prob": 0.9282,
+     "margin_p50": 15.35,
+     "poll_count": 0
+    },
+    "house-2026-CA-26": {
+     "dem_win_prob": 0.9847,
+     "margin_p50": 22.93,
+     "poll_count": 0
+    },
+    "house-2026-CA-27": {
+     "dem_win_prob": 0.9524,
+     "margin_p50": 18.16,
+     "poll_count": 0
+    },
+    "house-2026-CA-28": {
+     "dem_win_prob": 0.9993,
+     "margin_p50": 32.2,
+     "poll_count": 0
+    },
+    "house-2026-CA-29": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 38.23,
+     "poll_count": 0
+    },
+    "house-2026-CA-30": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 43.64,
+     "poll_count": 0
+    },
+    "house-2026-CA-31": {
+     "dem_win_prob": 0.9737,
+     "margin_p50": 20.18,
+     "poll_count": 0
+    },
+    "house-2026-CA-32": {
+     "dem_win_prob": 0.999,
+     "margin_p50": 31.99,
+     "poll_count": 0
+    },
+    "house-2026-CA-33": {
+     "dem_win_prob": 0.96,
+     "margin_p50": 18.26,
+     "poll_count": 0
+    },
+    "house-2026-CA-34": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 54.06,
+     "poll_count": 0
+    },
+    "house-2026-CA-35": {
+     "dem_win_prob": 0.9406,
+     "margin_p50": 16.73,
+     "poll_count": 0
+    },
+    "house-2026-CA-36": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 42.63,
+     "poll_count": 0
+    },
+    "house-2026-CA-37": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 62.92,
+     "poll_count": 0
+    },
+    "house-2026-CA-38": {
+     "dem_win_prob": 0.9718,
+     "margin_p50": 20.26,
+     "poll_count": 0
+    },
+    "house-2026-CA-39": {
+     "dem_win_prob": 0.9569,
+     "margin_p50": 17.87,
+     "poll_count": 0
+    },
+    "house-2026-CA-40": {
+     "dem_win_prob": 0.4012,
+     "margin_p50": -2.66,
+     "poll_count": 0
+    },
+    "house-2026-CA-41": {
+     "dem_win_prob": 0.9604,
+     "margin_p50": 18.84,
+     "poll_count": 0
+    },
+    "house-2026-CA-42": {
+     "dem_win_prob": 0.9779,
+     "margin_p50": 21.13,
+     "poll_count": 0
+    },
+    "house-2026-CA-43": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 51.67,
+     "poll_count": 0
+    },
+    "house-2026-CA-44": {
+     "dem_win_prob": 0.9998,
+     "margin_p50": 39.54,
+     "poll_count": 0
+    },
+    "house-2026-CA-45": {
+     "dem_win_prob": 0.9061,
+     "margin_p50": 13.83,
+     "poll_count": 0
+    },
+    "house-2026-CA-46": {
+     "dem_win_prob": 0.9881,
+     "margin_p50": 23.75,
+     "poll_count": 0
+    },
+    "house-2026-CA-47": {
+     "dem_win_prob": 0.9618,
+     "margin_p50": 18.34,
+     "poll_count": 0
+    },
+    "house-2026-CA-48": {
+     "dem_win_prob": 0.8624,
+     "margin_p50": 7.21,
+     "poll_count": 3
+    },
+    "house-2026-CA-49": {
+     "dem_win_prob": 0.9704,
+     "margin_p50": 19.96,
+     "poll_count": 0
+    },
+    "house-2026-CA-50": {
+     "dem_win_prob": 0.9928,
+     "margin_p50": 25.71,
+     "poll_count": 0
+    },
+    "house-2026-CA-51": {
+     "dem_win_prob": 0.9934,
+     "margin_p50": 25.67,
+     "poll_count": 0
+    },
+    "house-2026-CA-52": {
+     "dem_win_prob": 0.9909,
+     "margin_p50": 24.97,
+     "poll_count": 0
+    },
+    "house-2026-CO-01": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 58.32,
+     "poll_count": 0
+    },
+    "house-2026-CO-02": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 43.05,
+     "poll_count": 0
+    },
+    "house-2026-CO-03": {
+     "dem_win_prob": 0.371,
+     "margin_p50": -2.4,
+     "poll_count": 2
+    },
+    "house-2026-CO-04": {
+     "dem_win_prob": 0.2314,
+     "margin_p50": -5.65,
+     "poll_count": 1
+    },
+    "house-2026-CO-05": {
+     "dem_win_prob": 0.4863,
+     "margin_p50": -0.38,
+     "poll_count": 0
+    },
+    "house-2026-CO-06": {
+     "dem_win_prob": 0.995,
+     "margin_p50": 27.06,
+     "poll_count": 0
+    },
+    "house-2026-CO-07": {
+     "dem_win_prob": 0.9849,
+     "margin_p50": 22.34,
+     "poll_count": 0
+    },
+    "house-2026-CO-08": {
+     "dem_win_prob": 0.6413,
+     "margin_p50": 3.7,
+     "poll_count": 0
+    },
+    "house-2026-CT-01": {
+     "dem_win_prob": 0.9954,
+     "margin_p50": 27.37,
+     "poll_count": 0
+    },
+    "house-2026-CT-02": {
+     "dem_win_prob": 0.9036,
+     "margin_p50": 13.78,
+     "poll_count": 0
+    },
+    "house-2026-CT-03": {
+     "dem_win_prob": 0.967,
+     "margin_p50": 19.53,
+     "poll_count": 0
+    },
+    "house-2026-CT-04": {
+     "dem_win_prob": 0.996,
+     "margin_p50": 28.07,
+     "poll_count": 0
+    },
+    "house-2026-CT-05": {
+     "dem_win_prob": 0.8642,
+     "margin_p50": 11.99,
+     "poll_count": 0
+    },
+    "house-2026-DE-01": {
+     "dem_win_prob": 0.9701,
+     "margin_p50": 20.08,
+     "poll_count": 0
+    },
+    "house-2026-FL-01": {
+     "dem_win_prob": 0.0022,
+     "margin_p50": -31.51,
+     "poll_count": 0
+    },
+    "house-2026-FL-02": {
+     "dem_win_prob": 0.2515,
+     "margin_p50": -6.83,
+     "poll_count": 0
+    },
+    "house-2026-FL-03": {
+     "dem_win_prob": 0.1415,
+     "margin_p50": -11.24,
+     "poll_count": 0
+    },
+    "house-2026-FL-04": {
+     "dem_win_prob": 0.4456,
+     "margin_p50": -1.37,
+     "poll_count": 0
+    },
+    "house-2026-FL-05": {
+     "dem_win_prob": 0.1343,
+     "margin_p50": -11.62,
+     "poll_count": 0
+    },
+    "house-2026-FL-06": {
+     "dem_win_prob": 0.0167,
+     "margin_p50": -22.53,
+     "poll_count": 0
+    },
+    "house-2026-FL-07": {
+     "dem_win_prob": 0.4016,
+     "margin_p50": -1.82,
+     "poll_count": 1
+    },
+    "house-2026-FL-08": {
+     "dem_win_prob": 0.32,
+     "margin_p50": -5.01,
+     "poll_count": 0
+    },
+    "house-2026-FL-09": {
+     "dem_win_prob": 0.4722,
+     "margin_p50": -0.75,
+     "poll_count": 0
+    },
+    "house-2026-FL-10": {
+     "dem_win_prob": 0.9965,
+     "margin_p50": 28.95,
+     "poll_count": 0
+    },
+    "house-2026-FL-11": {
+     "dem_win_prob": 0.3227,
+     "margin_p50": -4.7,
+     "poll_count": 0
+    },
+    "house-2026-FL-12": {
+     "dem_win_prob": 0.3381,
+     "margin_p50": -4.41,
+     "poll_count": 0
+    },
+    "house-2026-FL-13": {
+     "dem_win_prob": 0.4218,
+     "margin_p50": -1.31,
+     "poll_count": 3
+    },
+    "house-2026-FL-14": {
+     "dem_win_prob": 0.6967,
+     "margin_p50": 3.84,
+     "poll_count": 1
+    },
+    "house-2026-FL-15": {
+     "dem_win_prob": 0.1829,
+     "margin_p50": -9.41,
+     "poll_count": 0
+    },
+    "house-2026-FL-16": {
+     "dem_win_prob": 0.2332,
+     "margin_p50": -5.37,
+     "poll_count": 1
+    },
+    "house-2026-FL-17": {
+     "dem_win_prob": 0.1115,
+     "margin_p50": -12.58,
+     "poll_count": 0
+    },
+    "house-2026-FL-18": {
+     "dem_win_prob": 0.2847,
+     "margin_p50": -5.86,
+     "poll_count": 0
+    },
+    "house-2026-FL-19": {
+     "dem_win_prob": 0.0159,
+     "margin_p50": -22.55,
+     "poll_count": 0
+    },
+    "house-2026-FL-20": {
+     "dem_win_prob": 0.9998,
+     "margin_p50": 37.42,
+     "poll_count": 0
+    },
+    "house-2026-FL-21": {
+     "dem_win_prob": 0.3095,
+     "margin_p50": -5.11,
+     "poll_count": 0
+    },
+    "house-2026-FL-22": {
+     "dem_win_prob": 0.6312,
+     "margin_p50": 2.43,
+     "poll_count": 1
+    },
+    "house-2026-FL-23": {
+     "dem_win_prob": 0.9515,
+     "margin_p50": 17.89,
+     "poll_count": 0
+    },
+    "house-2026-FL-24": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 41.1,
+     "poll_count": 0
+    },
+    "house-2026-FL-25": {
+     "dem_win_prob": 0.7256,
+     "margin_p50": 4.22,
+     "poll_count": 1
+    },
+    "house-2026-FL-26": {
+     "dem_win_prob": 0.2328,
+     "margin_p50": -7.64,
+     "poll_count": 0
+    },
+    "house-2026-FL-27": {
+     "dem_win_prob": 0.4223,
+     "margin_p50": -1.37,
+     "poll_count": 2
+    },
+    "house-2026-FL-28": {
+     "dem_win_prob": 0.2146,
+     "margin_p50": -6.46,
+     "poll_count": 1
+    },
+    "house-2026-GA-01": {
+     "dem_win_prob": 0.3196,
+     "margin_p50": -4.82,
+     "poll_count": 0
+    },
+    "house-2026-GA-02": {
+     "dem_win_prob": 0.9291,
+     "margin_p50": 15.99,
+     "poll_count": 0
+    },
+    "house-2026-GA-03": {
+     "dem_win_prob": 0.0215,
+     "margin_p50": -21.78,
+     "poll_count": 0
+    },
+    "house-2026-GA-04": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 53.84,
+     "poll_count": 0
+    },
+    "house-2026-GA-05": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 72.82,
+     "poll_count": 0
+    },
+    "house-2026-GA-06": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 51.37,
+     "poll_count": 0
+    },
+    "house-2026-GA-07": {
+     "dem_win_prob": 0.1212,
+     "margin_p50": -12.36,
+     "poll_count": 0
+    },
+    "house-2026-GA-08": {
+     "dem_win_prob": 0.0156,
+     "margin_p50": -23.09,
+     "poll_count": 0
+    },
+    "house-2026-GA-09": {
+     "dem_win_prob": 0.0037,
+     "margin_p50": -27.65,
+     "poll_count": 0
+    },
+    "house-2026-GA-10": {
+     "dem_win_prob": 0.1481,
+     "margin_p50": -10.49,
+     "poll_count": 0
+    },
+    "house-2026-GA-11": {
+     "dem_win_prob": 0.0836,
+     "margin_p50": -14.23,
+     "poll_count": 0
+    },
+    "house-2026-GA-12": {
+     "dem_win_prob": 0.3663,
+     "margin_p50": -3.46,
+     "poll_count": 0
+    },
+    "house-2026-GA-13": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 42.09,
+     "poll_count": 0
+    },
+    "house-2026-GA-14": {
+     "dem_win_prob": 0.0022,
+     "margin_p50": -30.84,
+     "poll_count": 0
+    },
+    "house-2026-HI-01": {
+     "dem_win_prob": 0.9981,
+     "margin_p50": 31.53,
+     "poll_count": 0
+    },
+    "house-2026-HI-02": {
+     "dem_win_prob": 0.997,
+     "margin_p50": 28.93,
+     "poll_count": 0
+    },
+    "house-2026-IA-01": {
+     "dem_win_prob": 0.7601,
+     "margin_p50": 5.25,
+     "poll_count": 1
+    },
+    "house-2026-IA-02": {
+     "dem_win_prob": 0.5869,
+     "margin_p50": 1.49,
+     "poll_count": 2
+    },
+    "house-2026-IA-03": {
+     "dem_win_prob": 0.576,
+     "margin_p50": 2.01,
+     "poll_count": 0
+    },
+    "house-2026-IA-04": {
+     "dem_win_prob": 0.0082,
+     "margin_p50": -25.87,
+     "poll_count": 0
+    },
+    "house-2026-ID-01": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -39.72,
+     "poll_count": 0
+    },
+    "house-2026-ID-02": {
+     "dem_win_prob": 0.0475,
+     "margin_p50": -17.85,
+     "poll_count": 0
+    },
+    "house-2026-IL-01": {
+     "dem_win_prob": 0.9997,
+     "margin_p50": 35.76,
+     "poll_count": 0
+    },
+    "house-2026-IL-02": {
+     "dem_win_prob": 0.9993,
+     "margin_p50": 36.69,
+     "poll_count": 0
+    },
+    "house-2026-IL-03": {
+     "dem_win_prob": 0.9996,
+     "margin_p50": 35.23,
+     "poll_count": 0
+    },
+    "house-2026-IL-04": {
+     "dem_win_prob": 0.999,
+     "margin_p50": 32.7,
+     "poll_count": 0
+    },
+    "house-2026-IL-05": {
+     "dem_win_prob": 0.9997,
+     "margin_p50": 40.01,
+     "poll_count": 0
+    },
+    "house-2026-IL-06": {
+     "dem_win_prob": 0.9133,
+     "margin_p50": 14.7,
+     "poll_count": 0
+    },
+    "house-2026-IL-07": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 66.64,
+     "poll_count": 0
+    },
+    "house-2026-IL-08": {
+     "dem_win_prob": 0.9292,
+     "margin_p50": 15.66,
+     "poll_count": 0
+    },
+    "house-2026-IL-09": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 39.53,
+     "poll_count": 0
+    },
+    "house-2026-IL-10": {
+     "dem_win_prob": 0.994,
+     "margin_p50": 27.47,
+     "poll_count": 0
+    },
+    "house-2026-IL-11": {
+     "dem_win_prob": 0.9632,
+     "margin_p50": 19.01,
+     "poll_count": 0
+    },
+    "house-2026-IL-12": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -38.71,
+     "poll_count": 0
+    },
+    "house-2026-IL-13": {
+     "dem_win_prob": 0.9593,
+     "margin_p50": 18.36,
+     "poll_count": 0
+    },
+    "house-2026-IL-14": {
+     "dem_win_prob": 0.9197,
+     "margin_p50": 14.54,
+     "poll_count": 0
+    },
+    "house-2026-IL-15": {
+     "dem_win_prob": 0.0003,
+     "margin_p50": -34.97,
+     "poll_count": 0
+    },
+    "house-2026-IL-16": {
+     "dem_win_prob": 0.0805,
+     "margin_p50": -14.93,
+     "poll_count": 0
+    },
+    "house-2026-IL-17": {
+     "dem_win_prob": 0.9087,
+     "margin_p50": 14.19,
+     "poll_count": 0
+    },
+    "house-2026-IN-01": {
+     "dem_win_prob": 0.853,
+     "margin_p50": 11.13,
+     "poll_count": 0
+    },
+    "house-2026-IN-02": {
+     "dem_win_prob": 0.0285,
+     "margin_p50": -19.84,
+     "poll_count": 0
+    },
+    "house-2026-IN-03": {
+     "dem_win_prob": 0.0082,
+     "margin_p50": -25.57,
+     "poll_count": 0
+    },
+    "house-2026-IN-04": {
+     "dem_win_prob": 0.0124,
+     "margin_p50": -23.54,
+     "poll_count": 0
+    },
+    "house-2026-IN-05": {
+     "dem_win_prob": 0.3245,
+     "margin_p50": -3.01,
+     "poll_count": 2
+    },
+    "house-2026-IN-06": {
+     "dem_win_prob": 0.0062,
+     "margin_p50": -27.1,
+     "poll_count": 0
+    },
+    "house-2026-IN-07": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 43.92,
+     "poll_count": 0
+    },
+    "house-2026-IN-08": {
+     "dem_win_prob": 0.0019,
+     "margin_p50": -30.55,
+     "poll_count": 0
+    },
+    "house-2026-IN-09": {
+     "dem_win_prob": 0.0095,
+     "margin_p50": -24.25,
+     "poll_count": 0
+    },
+    "house-2026-KS-01": {
+     "dem_win_prob": 0.007,
+     "margin_p50": -25.7,
+     "poll_count": 0
+    },
+    "house-2026-KS-02": {
+     "dem_win_prob": 0.1499,
+     "margin_p50": -11.01,
+     "poll_count": 0
+    },
+    "house-2026-KS-03": {
+     "dem_win_prob": 0.8994,
+     "margin_p50": 13.86,
+     "poll_count": 0
+    },
+    "house-2026-KS-04": {
+     "dem_win_prob": 0.066,
+     "margin_p50": -15.44,
+     "poll_count": 0
+    },
+    "house-2026-KY-01": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -42.98,
+     "poll_count": 0
+    },
+    "house-2026-KY-02": {
+     "dem_win_prob": 0.0003,
+     "margin_p50": -36.48,
+     "poll_count": 0
+    },
+    "house-2026-KY-03": {
+     "dem_win_prob": 0.9881,
+     "margin_p50": 24.9,
+     "poll_count": 0
+    },
+    "house-2026-KY-04": {
+     "dem_win_prob": 0.0027,
+     "margin_p50": -29.64,
+     "poll_count": 0
+    },
+    "house-2026-KY-05": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -60.8,
+     "poll_count": 0
+    },
+    "house-2026-KY-06": {
+     "dem_win_prob": 0.7956,
+     "margin_p50": 5.48,
+     "poll_count": 3
+    },
+    "house-2026-LA-01": {
+     "dem_win_prob": 0.0008,
+     "margin_p50": -33.07,
+     "poll_count": 0
+    },
+    "house-2026-LA-02": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 49.19,
+     "poll_count": 0
+    },
+    "house-2026-LA-03": {
+     "dem_win_prob": 0.0031,
+     "margin_p50": -30.07,
+     "poll_count": 0
+    },
+    "house-2026-LA-04": {
+     "dem_win_prob": 0.005,
+     "margin_p50": -28.11,
+     "poll_count": 0
+    },
+    "house-2026-LA-05": {
+     "dem_win_prob": 0.0041,
+     "margin_p50": -27.58,
+     "poll_count": 0
+    },
+    "house-2026-LA-06": {
+     "dem_win_prob": 0.0549,
+     "margin_p50": -17.21,
+     "poll_count": 0
+    },
+    "house-2026-MA-01": {
+     "dem_win_prob": 0.9654,
+     "margin_p50": 19.21,
+     "poll_count": 0
+    },
+    "house-2026-MA-02": {
+     "dem_win_prob": 0.9966,
+     "margin_p50": 28.43,
+     "poll_count": 0
+    },
+    "house-2026-MA-03": {
+     "dem_win_prob": 0.9868,
+     "margin_p50": 23.87,
+     "poll_count": 0
+    },
+    "house-2026-MA-04": {
+     "dem_win_prob": 0.9892,
+     "margin_p50": 24.62,
+     "poll_count": 0
+    },
+    "house-2026-MA-05": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 47.41,
+     "poll_count": 0
+    },
+    "house-2026-MA-06": {
+     "dem_win_prob": 0.9936,
+     "margin_p50": 25.54,
+     "poll_count": 0
+    },
+    "house-2026-MA-07": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 65.59,
+     "poll_count": 0
+    },
+    "house-2026-MA-08": {
+     "dem_win_prob": 0.9988,
+     "margin_p50": 30.71,
+     "poll_count": 0
+    },
+    "house-2026-MA-09": {
+     "dem_win_prob": 0.9409,
+     "margin_p50": 16.85,
+     "poll_count": 0
+    },
+    "house-2026-MD-01": {
+     "dem_win_prob": 0.1766,
+     "margin_p50": -9.92,
+     "poll_count": 0
+    },
+    "house-2026-MD-02": {
+     "dem_win_prob": 0.9891,
+     "margin_p50": 23.64,
+     "poll_count": 0
+    },
+    "house-2026-MD-03": {
+     "dem_win_prob": 0.9968,
+     "margin_p50": 28.42,
+     "poll_count": 0
+    },
+    "house-2026-MD-04": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 75.99,
+     "poll_count": 0
+    },
+    "house-2026-MD-05": {
+     "dem_win_prob": 0.9998,
+     "margin_p50": 36.59,
+     "poll_count": 0
+    },
+    "house-2026-MD-06": {
+     "dem_win_prob": 0.8773,
+     "margin_p50": 12.24,
+     "poll_count": 0
+    },
+    "house-2026-MD-07": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 61.09,
+     "poll_count": 0
+    },
+    "house-2026-MD-08": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 58.83,
+     "poll_count": 0
+    },
+    "house-2026-ME-01": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 31.28,
+     "poll_count": 1
+    },
+    "house-2026-ME-02": {
+     "dem_win_prob": 0.1996,
+     "margin_p50": -5.7,
+     "poll_count": 4
+    },
+    "house-2026-MI-01": {
+     "dem_win_prob": 0.1098,
+     "margin_p50": -12.92,
+     "poll_count": 0
+    },
+    "house-2026-MI-02": {
+     "dem_win_prob": 0.01,
+     "margin_p50": -24.34,
+     "poll_count": 0
+    },
+    "house-2026-MI-03": {
+     "dem_win_prob": 0.9379,
+     "margin_p50": 16.26,
+     "poll_count": 0
+    },
+    "house-2026-MI-04": {
+     "dem_win_prob": 0.6226,
+     "margin_p50": 2.49,
+     "poll_count": 1
+    },
+    "house-2026-MI-05": {
+     "dem_win_prob": 0.0274,
+     "margin_p50": -20.4,
+     "poll_count": 0
+    },
+    "house-2026-MI-06": {
+     "dem_win_prob": 0.9959,
+     "margin_p50": 28.65,
+     "poll_count": 0
+    },
+    "house-2026-MI-07": {
+     "dem_win_prob": 0.698,
+     "margin_p50": 3.67,
+     "poll_count": 2
+    },
+    "house-2026-MI-08": {
+     "dem_win_prob": 0.7381,
+     "margin_p50": 6.69,
+     "poll_count": 0
+    },
+    "house-2026-MI-09": {
+     "dem_win_prob": 0.0057,
+     "margin_p50": -26.64,
+     "poll_count": 0
+    },
+    "house-2026-MI-10": {
+     "dem_win_prob": 0.5068,
+     "margin_p50": 0.12,
+     "poll_count": 1
+    },
+    "house-2026-MI-11": {
+     "dem_win_prob": 0.9829,
+     "margin_p50": 22.81,
+     "poll_count": 0
+    },
+    "house-2026-MI-12": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 41.94,
+     "poll_count": 0
+    },
+    "house-2026-MI-13": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 43.7,
+     "poll_count": 0
+    },
+    "house-2026-MN-01": {
+     "dem_win_prob": 0.4614,
+     "margin_p50": -0.6,
+     "poll_count": 3
+    },
+    "house-2026-MN-02": {
+     "dem_win_prob": 0.9211,
+     "margin_p50": 15.03,
+     "poll_count": 0
+    },
+    "house-2026-MN-03": {
+     "dem_win_prob": 0.9936,
+     "margin_p50": 26.83,
+     "poll_count": 0
+    },
+    "house-2026-MN-04": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 39.04,
+     "poll_count": 0
+    },
+    "house-2026-MN-05": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 64.28,
+     "poll_count": 0
+    },
+    "house-2026-MN-06": {
+     "dem_win_prob": 0.1467,
+     "margin_p50": -11.12,
+     "poll_count": 0
+    },
+    "house-2026-MN-07": {
+     "dem_win_prob": 0.0012,
+     "margin_p50": -31.67,
+     "poll_count": 0
+    },
+    "house-2026-MN-08": {
+     "dem_win_prob": 0.3259,
+     "margin_p50": -4.77,
+     "poll_count": 0
+    },
+    "house-2026-MO-01": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 59.55,
+     "poll_count": 0
+    },
+    "house-2026-MO-02": {
+     "dem_win_prob": 0.5088,
+     "margin_p50": 0.14,
+     "poll_count": 3
+    },
+    "house-2026-MO-03": {
+     "dem_win_prob": 0.1434,
+     "margin_p50": -11.33,
+     "poll_count": 0
+    },
+    "house-2026-MO-04": {
+     "dem_win_prob": 0.1104,
+     "margin_p50": -13.06,
+     "poll_count": 0
+    },
+    "house-2026-MO-05": {
+     "dem_win_prob": 0.279,
+     "margin_p50": -6.29,
+     "poll_count": 0
+    },
+    "house-2026-MO-06": {
+     "dem_win_prob": 0.0303,
+     "margin_p50": -19.86,
+     "poll_count": 0
+    },
+    "house-2026-MO-07": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -38.04,
+     "poll_count": 0
+    },
+    "house-2026-MO-08": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -49.89,
+     "poll_count": 0
+    },
+    "house-2026-MS-01": {
+     "dem_win_prob": 0.0022,
+     "margin_p50": -31.26,
+     "poll_count": 0
+    },
+    "house-2026-MS-02": {
+     "dem_win_prob": 0.9917,
+     "margin_p50": 25.97,
+     "poll_count": 0
+    },
+    "house-2026-MS-03": {
+     "dem_win_prob": 0.0202,
+     "margin_p50": -21.77,
+     "poll_count": 0
+    },
+    "house-2026-MS-04": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -37.66,
+     "poll_count": 0
+    },
+    "house-2026-MT-01": {
+     "dem_win_prob": 0.6064,
+     "margin_p50": 1.76,
+     "poll_count": 5
+    },
+    "house-2026-MT-02": {
+     "dem_win_prob": 0.0031,
+     "margin_p50": -23.35,
+     "poll_count": 1
+    },
+    "house-2026-NC-01": {
+     "dem_win_prob": 0.874,
+     "margin_p50": 8.76,
+     "poll_count": 1
+    },
+    "house-2026-NC-02": {
+     "dem_win_prob": 0.9996,
+     "margin_p50": 37.29,
+     "poll_count": 0
+    },
+    "house-2026-NC-03": {
+     "dem_win_prob": 0.3961,
+     "margin_p50": -2.72,
+     "poll_count": 0
+    },
+    "house-2026-NC-04": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 47.37,
+     "poll_count": 0
+    },
+    "house-2026-NC-05": {
+     "dem_win_prob": 0.2604,
+     "margin_p50": -6.74,
+     "poll_count": 0
+    },
+    "house-2026-NC-06": {
+     "dem_win_prob": 0.2706,
+     "margin_p50": -6.32,
+     "poll_count": 0
+    },
+    "house-2026-NC-07": {
+     "dem_win_prob": 0.3824,
+     "margin_p50": -3.09,
+     "poll_count": 0
+    },
+    "house-2026-NC-08": {
+     "dem_win_prob": 0.1991,
+     "margin_p50": -8.8,
+     "poll_count": 0
+    },
+    "house-2026-NC-09": {
+     "dem_win_prob": 0.2138,
+     "margin_p50": -5.71,
+     "poll_count": 1
+    },
+    "house-2026-NC-10": {
+     "dem_win_prob": 0.2566,
+     "margin_p50": -6.65,
+     "poll_count": 0
+    },
+    "house-2026-NC-11": {
+     "dem_win_prob": 0.8572,
+     "margin_p50": 8.04,
+     "poll_count": 1
+    },
+    "house-2026-NC-12": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 48.15,
+     "poll_count": 0
+    },
+    "house-2026-NC-13": {
+     "dem_win_prob": 0.3017,
+     "margin_p50": -5.39,
+     "poll_count": 0
+    },
+    "house-2026-NC-14": {
+     "dem_win_prob": 0.3392,
+     "margin_p50": -4.04,
+     "poll_count": 0
+    },
+    "house-2026-ND-01": {
+     "dem_win_prob": 0.0014,
+     "margin_p50": -31.86,
+     "poll_count": 0
+    },
+    "house-2026-NE-01": {
+     "dem_win_prob": 0.5035,
+     "margin_p50": 0.06,
+     "poll_count": 4
+    },
+    "house-2026-NE-02": {
+     "dem_win_prob": 0.9059,
+     "margin_p50": 9.79,
+     "poll_count": 2
+    },
+    "house-2026-NE-03": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -50.04,
+     "poll_count": 0
+    },
+    "house-2026-NH-01": {
+     "dem_win_prob": 0.8244,
+     "margin_p50": 6.29,
+     "poll_count": 3
+    },
+    "house-2026-NH-02": {
+     "dem_win_prob": 0.9971,
+     "margin_p50": 17.86,
+     "poll_count": 5
+    },
+    "house-2026-NJ-01": {
+     "dem_win_prob": 0.9897,
+     "margin_p50": 23.45,
+     "poll_count": 0
+    },
+    "house-2026-NJ-02": {
+     "dem_win_prob": 0.0867,
+     "margin_p50": -10.24,
+     "poll_count": 1
+    },
+    "house-2026-NJ-03": {
+     "dem_win_prob": 0.9118,
+     "margin_p50": 14.4,
+     "poll_count": 0
+    },
+    "house-2026-NJ-04": {
+     "dem_win_prob": 0.0169,
+     "margin_p50": -23.42,
+     "poll_count": 0
+    },
+    "house-2026-NJ-05": {
+     "dem_win_prob": 0.7956,
+     "margin_p50": 8.73,
+     "poll_count": 0
+    },
+    "house-2026-NJ-06": {
+     "dem_win_prob": 0.8891,
+     "margin_p50": 12.84,
+     "poll_count": 0
+    },
+    "house-2026-NJ-07": {
+     "dem_win_prob": 0.643,
+     "margin_p50": 2.82,
+     "poll_count": 1
+    },
+    "house-2026-NJ-08": {
+     "dem_win_prob": 0.9975,
+     "margin_p50": 28.79,
+     "poll_count": 0
+    },
+    "house-2026-NJ-09": {
+     "dem_win_prob": 0.7472,
+     "margin_p50": 7.11,
+     "poll_count": 0
+    },
+    "house-2026-NJ-10": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 52.64,
+     "poll_count": 0
+    },
+    "house-2026-NJ-11": {
+     "dem_win_prob": 0.9181,
+     "margin_p50": 14.81,
+     "poll_count": 0
+    },
+    "house-2026-NJ-12": {
+     "dem_win_prob": 0.9967,
+     "margin_p50": 28.63,
+     "poll_count": 0
+    },
+    "house-2026-NM-01": {
+     "dem_win_prob": 0.996,
+     "margin_p50": 20.27,
+     "poll_count": 1
+    },
+    "house-2026-NM-02": {
+     "dem_win_prob": 0.7589,
+     "margin_p50": 5.19,
+     "poll_count": 1
+    },
+    "house-2026-NM-03": {
+     "dem_win_prob": 0.9711,
+     "margin_p50": 14.06,
+     "poll_count": 1
+    },
+    "house-2026-NV-01": {
+     "dem_win_prob": 0.8824,
+     "margin_p50": 12.51,
+     "poll_count": 0
+    },
+    "house-2026-NV-02": {
+     "dem_win_prob": 0.3086,
+     "margin_p50": -3.57,
+     "poll_count": 1
+    },
+    "house-2026-NV-03": {
+     "dem_win_prob": 0.8409,
+     "margin_p50": 10.48,
+     "poll_count": 0
+    },
+    "house-2026-NV-04": {
+     "dem_win_prob": 0.8861,
+     "margin_p50": 12.55,
+     "poll_count": 0
+    },
+    "house-2026-NY-01": {
+     "dem_win_prob": 0.3427,
+     "margin_p50": -3.2,
+     "poll_count": 1
+    },
+    "house-2026-NY-02": {
+     "dem_win_prob": 0.2213,
+     "margin_p50": -8.07,
+     "poll_count": 0
+    },
+    "house-2026-NY-03": {
+     "dem_win_prob": 0.6842,
+     "margin_p50": 5.09,
+     "poll_count": 0
+    },
+    "house-2026-NY-04": {
+     "dem_win_prob": 0.7981,
+     "margin_p50": 6.82,
+     "poll_count": 1
+    },
+    "house-2026-NY-05": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 44.25,
+     "poll_count": 0
+    },
+    "house-2026-NY-06": {
+     "dem_win_prob": 0.8896,
+     "margin_p50": 12.68,
+     "poll_count": 0
+    },
+    "house-2026-NY-07": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 48.39,
+     "poll_count": 0
+    },
+    "house-2026-NY-08": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 46.03,
+     "poll_count": 0
+    },
+    "house-2026-NY-09": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 43.28,
+     "poll_count": 0
+    },
+    "house-2026-NY-10": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 62.53,
+     "poll_count": 0
+    },
+    "house-2026-NY-11": {
+     "dem_win_prob": 0.0592,
+     "margin_p50": -16.85,
+     "poll_count": 0
+    },
+    "house-2026-NY-12": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 65.44,
+     "poll_count": 0
+    },
+    "house-2026-NY-13": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 60.87,
+     "poll_count": 0
+    },
+    "house-2026-NY-14": {
+     "dem_win_prob": 0.9998,
+     "margin_p50": 35.25,
+     "poll_count": 0
+    },
+    "house-2026-NY-15": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 50.02,
+     "poll_count": 0
+    },
+    "house-2026-NY-16": {
+     "dem_win_prob": 0.9998,
+     "margin_p50": 36.04,
+     "poll_count": 0
+    },
+    "house-2026-NY-17": {
+     "dem_win_prob": 0.4293,
+     "margin_p50": -1.22,
+     "poll_count": 3
+    },
+    "house-2026-NY-18": {
+     "dem_win_prob": 0.8585,
+     "margin_p50": 8.72,
+     "poll_count": 1
+    },
+    "house-2026-NY-19": {
+     "dem_win_prob": 0.8001,
+     "margin_p50": 8.9,
+     "poll_count": 0
+    },
+    "house-2026-NY-20": {
+     "dem_win_prob": 0.9642,
+     "margin_p50": 19.47,
+     "poll_count": 0
+    },
+    "house-2026-NY-21": {
+     "dem_win_prob": 0.3843,
+     "margin_p50": -2.06,
+     "poll_count": 4
+    },
+    "house-2026-NY-22": {
+     "dem_win_prob": 0.9028,
+     "margin_p50": 13.81,
+     "poll_count": 0
+    },
+    "house-2026-NY-23": {
+     "dem_win_prob": 0.1131,
+     "margin_p50": -12.89,
+     "poll_count": 0
+    },
+    "house-2026-NY-24": {
+     "dem_win_prob": 0.0788,
+     "margin_p50": -14.85,
+     "poll_count": 0
+    },
+    "house-2026-NY-25": {
+     "dem_win_prob": 0.9887,
+     "margin_p50": 23.64,
+     "poll_count": 0
+    },
+    "house-2026-NY-26": {
+     "dem_win_prob": 0.9873,
+     "margin_p50": 24.05,
+     "poll_count": 0
+    },
+    "house-2026-OH-01": {
+     "dem_win_prob": 0.797,
+     "margin_p50": 6.2,
+     "poll_count": 1
+    },
+    "house-2026-OH-02": {
+     "dem_win_prob": 0.0004,
+     "margin_p50": -37.3,
+     "poll_count": 0
+    },
+    "house-2026-OH-03": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 42.58,
+     "poll_count": 0
+    },
+    "house-2026-OH-04": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -37.73,
+     "poll_count": 0
+    },
+    "house-2026-OH-05": {
+     "dem_win_prob": 0.0698,
+     "margin_p50": -16.03,
+     "poll_count": 0
+    },
+    "house-2026-OH-06": {
+     "dem_win_prob": 0.0029,
+     "margin_p50": -29.06,
+     "poll_count": 0
+    },
+    "house-2026-OH-07": {
+     "dem_win_prob": 0.9198,
+     "margin_p50": 9.44,
+     "poll_count": 3
+    },
+    "house-2026-OH-08": {
+     "dem_win_prob": 0.2821,
+     "margin_p50": -5.94,
+     "poll_count": 0
+    },
+    "house-2026-OH-09": {
+     "dem_win_prob": 0.5006,
+     "margin_p50": 0.01,
+     "poll_count": 1
+    },
+    "house-2026-OH-10": {
+     "dem_win_prob": 0.5664,
+     "margin_p50": 1.22,
+     "poll_count": 1
+    },
+    "house-2026-OH-11": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 56.24,
+     "poll_count": 0
+    },
+    "house-2026-OH-12": {
+     "dem_win_prob": 0.0123,
+     "margin_p50": -23.93,
+     "poll_count": 0
+    },
+    "house-2026-OH-13": {
+     "dem_win_prob": 0.8934,
+     "margin_p50": 13.14,
+     "poll_count": 0
+    },
+    "house-2026-OH-14": {
+     "dem_win_prob": 0.134,
+     "margin_p50": -11.7,
+     "poll_count": 0
+    },
+    "house-2026-OH-15": {
+     "dem_win_prob": 0.4622,
+     "margin_p50": -0.69,
+     "poll_count": 3
+    },
+    "house-2026-OK-01": {
+     "dem_win_prob": 0.1307,
+     "margin_p50": -12.07,
+     "poll_count": 0
+    },
+    "house-2026-OK-02": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -52.06,
+     "poll_count": 0
+    },
+    "house-2026-OK-03": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -41.34,
+     "poll_count": 0
+    },
+    "house-2026-OK-04": {
+     "dem_win_prob": 0.0057,
+     "margin_p50": -26.94,
+     "poll_count": 0
+    },
+    "house-2026-OK-05": {
+     "dem_win_prob": 0.2525,
+     "margin_p50": -6.77,
+     "poll_count": 0
+    },
+    "house-2026-OR-01": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 41.65,
+     "poll_count": 0
+    },
+    "house-2026-OR-02": {
+     "dem_win_prob": 0.0485,
+     "margin_p50": -18.05,
+     "poll_count": 0
+    },
+    "house-2026-OR-03": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 48.99,
+     "poll_count": 0
+    },
+    "house-2026-OR-04": {
+     "dem_win_prob": 0.9695,
+     "margin_p50": 20.16,
+     "poll_count": 0
+    },
+    "house-2026-OR-05": {
+     "dem_win_prob": 0.9511,
+     "margin_p50": 17.23,
+     "poll_count": 0
+    },
+    "house-2026-OR-06": {
+     "dem_win_prob": 0.9659,
+     "margin_p50": 19.4,
+     "poll_count": 0
+    },
+    "house-2026-PA-01": {
+     "dem_win_prob": 0.4475,
+     "margin_p50": -0.98,
+     "poll_count": 1
+    },
+    "house-2026-PA-02": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 38.45,
+     "poll_count": 0
+    },
+    "house-2026-PA-03": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 78.52,
+     "poll_count": 0
+    },
+    "house-2026-PA-04": {
+     "dem_win_prob": 0.9768,
+     "margin_p50": 20.94,
+     "poll_count": 0
+    },
+    "house-2026-PA-05": {
+     "dem_win_prob": 0.9993,
+     "margin_p50": 32.39,
+     "poll_count": 0
+    },
+    "house-2026-PA-06": {
+     "dem_win_prob": 0.9458,
+     "margin_p50": 17.09,
+     "poll_count": 0
+    },
+    "house-2026-PA-07": {
+     "dem_win_prob": 0.7514,
+     "margin_p50": 4.57,
+     "poll_count": 3
+    },
+    "house-2026-PA-08": {
+     "dem_win_prob": 0.5533,
+     "margin_p50": 0.94,
+     "poll_count": 2
+    },
+    "house-2026-PA-09": {
+     "dem_win_prob": 0.0016,
+     "margin_p50": -32.15,
+     "poll_count": 0
+    },
+    "house-2026-PA-10": {
+     "dem_win_prob": 0.7495,
+     "margin_p50": 4.66,
+     "poll_count": 3
+    },
+    "house-2026-PA-11": {
+     "dem_win_prob": 0.108,
+     "margin_p50": -13.2,
+     "poll_count": 0
+    },
+    "house-2026-PA-12": {
+     "dem_win_prob": 0.9881,
+     "margin_p50": 24.06,
+     "poll_count": 0
+    },
+    "house-2026-PA-13": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -40.66,
+     "poll_count": 0
+    },
+    "house-2026-PA-14": {
+     "dem_win_prob": 0.0051,
+     "margin_p50": -26.5,
+     "poll_count": 0
+    },
+    "house-2026-PA-15": {
+     "dem_win_prob": 0.0018,
+     "margin_p50": -32.14,
+     "poll_count": 0
+    },
+    "house-2026-PA-16": {
+     "dem_win_prob": 0.0892,
+     "margin_p50": -14.54,
+     "poll_count": 0
+    },
+    "house-2026-PA-17": {
+     "dem_win_prob": 0.8738,
+     "margin_p50": 11.91,
+     "poll_count": 0
+    },
+    "house-2026-RI-01": {
+     "dem_win_prob": 0.9991,
+     "margin_p50": 23.46,
+     "poll_count": 1
+    },
+    "house-2026-RI-02": {
+     "dem_win_prob": 0.9648,
+     "margin_p50": 13.53,
+     "poll_count": 1
+    },
+    "house-2026-SC-01": {
+     "dem_win_prob": 0.5071,
+     "margin_p50": 0.12,
+     "poll_count": 2
+    },
+    "house-2026-SC-02": {
+     "dem_win_prob": 0.3784,
+     "margin_p50": -3.19,
+     "poll_count": 0
+    },
+    "house-2026-SC-03": {
+     "dem_win_prob": 0.0003,
+     "margin_p50": -38.48,
+     "poll_count": 0
+    },
+    "house-2026-SC-04": {
+     "dem_win_prob": 0.084,
+     "margin_p50": -14.56,
+     "poll_count": 0
+    },
+    "house-2026-SC-05": {
+     "dem_win_prob": 0.1021,
+     "margin_p50": -13.43,
+     "poll_count": 0
+    },
+    "house-2026-SC-06": {
+     "dem_win_prob": 0.994,
+     "margin_p50": 28.08,
+     "poll_count": 0
+    },
+    "house-2026-SC-07": {
+     "dem_win_prob": 0.0469,
+     "margin_p50": -17.79,
+     "poll_count": 0
+    },
+    "house-2026-SD-01": {
+     "dem_win_prob": 0.0002,
+     "margin_p50": -29.19,
+     "poll_count": 1
+    },
+    "house-2026-TN-01": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -54.32,
+     "poll_count": 0
+    },
+    "house-2026-TN-02": {
+     "dem_win_prob": 0.0049,
+     "margin_p50": -27.52,
+     "poll_count": 0
+    },
+    "house-2026-TN-03": {
+     "dem_win_prob": 0.0023,
+     "margin_p50": -29.8,
+     "poll_count": 0
+    },
+    "house-2026-TN-04": {
+     "dem_win_prob": 0.0808,
+     "margin_p50": -15.08,
+     "poll_count": 0
+    },
+    "house-2026-TN-05": {
+     "dem_win_prob": 0.0903,
+     "margin_p50": -14.05,
+     "poll_count": 0
+    },
+    "house-2026-TN-06": {
+     "dem_win_prob": 0.046,
+     "margin_p50": -18.0,
+     "poll_count": 0
+    },
+    "house-2026-TN-07": {
+     "dem_win_prob": 0.1749,
+     "margin_p50": -9.86,
+     "poll_count": 0
+    },
+    "house-2026-TN-08": {
+     "dem_win_prob": 0.1591,
+     "margin_p50": -10.22,
+     "poll_count": 0
+    },
+    "house-2026-TN-09": {
+     "dem_win_prob": 0.2395,
+     "margin_p50": -5.44,
+     "poll_count": 1
+    },
+    "house-2026-TX-01": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -44.94,
+     "poll_count": 0
+    },
+    "house-2026-TX-02": {
+     "dem_win_prob": 0.099,
+     "margin_p50": -13.49,
+     "poll_count": 0
+    },
+    "house-2026-TX-03": {
+     "dem_win_prob": 0.0921,
+     "margin_p50": -14.37,
+     "poll_count": 0
+    },
+    "house-2026-TX-04": {
+     "dem_win_prob": 0.0688,
+     "margin_p50": -15.92,
+     "poll_count": 0
+    },
+    "house-2026-TX-05": {
+     "dem_win_prob": 0.1312,
+     "margin_p50": -11.81,
+     "poll_count": 0
+    },
+    "house-2026-TX-06": {
+     "dem_win_prob": 0.0955,
+     "margin_p50": -13.73,
+     "poll_count": 0
+    },
+    "house-2026-TX-07": {
+     "dem_win_prob": 0.9963,
+     "margin_p50": 28.81,
+     "poll_count": 0
+    },
+    "house-2026-TX-08": {
+     "dem_win_prob": 0.0307,
+     "margin_p50": -19.69,
+     "poll_count": 0
+    },
+    "house-2026-TX-09": {
+     "dem_win_prob": 0.2671,
+     "margin_p50": -6.45,
+     "poll_count": 0
+    },
+    "house-2026-TX-10": {
+     "dem_win_prob": 0.1067,
+     "margin_p50": -13.22,
+     "poll_count": 0
+    },
+    "house-2026-TX-11": {
+     "dem_win_prob": 0.0039,
+     "margin_p50": -27.9,
+     "poll_count": 0
+    },
+    "house-2026-TX-12": {
+     "dem_win_prob": 0.0805,
+     "margin_p50": -14.85,
+     "poll_count": 0
+    },
+    "house-2026-TX-13": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -41.61,
+     "poll_count": 0
+    },
+    "house-2026-TX-14": {
+     "dem_win_prob": 0.0733,
+     "margin_p50": -15.04,
+     "poll_count": 0
+    },
+    "house-2026-TX-15": {
+     "dem_win_prob": 0.8569,
+     "margin_p50": 7.01,
+     "poll_count": 4
+    },
+    "house-2026-TX-16": {
+     "dem_win_prob": 0.9838,
+     "margin_p50": 22.91,
+     "poll_count": 0
+    },
+    "house-2026-TX-17": {
+     "dem_win_prob": 0.1321,
+     "margin_p50": -11.65,
+     "poll_count": 0
+    },
+    "house-2026-TX-18": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 56.43,
+     "poll_count": 0
+    },
+    "house-2026-TX-19": {
+     "dem_win_prob": 0.0,
+     "margin_p50": -47.65,
+     "poll_count": 0
+    },
+    "house-2026-TX-20": {
+     "dem_win_prob": 0.9987,
+     "margin_p50": 32.7,
+     "poll_count": 0
+    },
+    "house-2026-TX-21": {
+     "dem_win_prob": 0.1198,
+     "margin_p50": -11.98,
+     "poll_count": 0
+    },
+    "house-2026-TX-22": {
+     "dem_win_prob": 0.104,
+     "margin_p50": -12.89,
+     "poll_count": 0
+    },
+    "house-2026-TX-23": {
+     "dem_win_prob": 0.4654,
+     "margin_p50": -0.64,
+     "poll_count": 2
+    },
+    "house-2026-TX-24": {
+     "dem_win_prob": 0.4262,
+     "margin_p50": -1.9,
+     "poll_count": 0
+    },
+    "house-2026-TX-25": {
+     "dem_win_prob": 0.082,
+     "margin_p50": -15.02,
+     "poll_count": 0
+    },
+    "house-2026-TX-26": {
+     "dem_win_prob": 0.0812,
+     "margin_p50": -14.68,
+     "poll_count": 0
+    },
+    "house-2026-TX-27": {
+     "dem_win_prob": 0.1325,
+     "margin_p50": -11.23,
+     "poll_count": 0
+    },
+    "house-2026-TX-28": {
+     "dem_win_prob": 0.993,
+     "margin_p50": 17.24,
+     "poll_count": 2
+    },
+    "house-2026-TX-29": {
+     "dem_win_prob": 0.9994,
+     "margin_p50": 34.41,
+     "poll_count": 0
+    },
+    "house-2026-TX-30": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 48.95,
+     "poll_count": 0
+    },
+    "house-2026-TX-31": {
+     "dem_win_prob": 0.1156,
+     "margin_p50": -12.25,
+     "poll_count": 0
+    },
+    "house-2026-TX-32": {
+     "dem_win_prob": 0.3512,
+     "margin_p50": -3.92,
+     "poll_count": 0
+    },
+    "house-2026-TX-33": {
+     "dem_win_prob": 0.9997,
+     "margin_p50": 36.15,
+     "poll_count": 0
+    },
+    "house-2026-TX-34": {
+     "dem_win_prob": 0.8307,
+     "margin_p50": 6.46,
+     "poll_count": 2
+    },
+    "house-2026-TX-35": {
+     "dem_win_prob": 0.4835,
+     "margin_p50": -0.27,
+     "poll_count": 3
+    },
+    "house-2026-TX-36": {
+     "dem_win_prob": 0.063,
+     "margin_p50": -16.19,
+     "poll_count": 0
+    },
+    "house-2026-TX-37": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 58.32,
+     "poll_count": 0
+    },
+    "house-2026-TX-38": {
+     "dem_win_prob": 0.1379,
+     "margin_p50": -11.12,
+     "poll_count": 0
+    },
+    "house-2026-UT-01": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 40.65,
+     "poll_count": 1
+    },
+    "house-2026-UT-02": {
+     "dem_win_prob": 0.0698,
+     "margin_p50": -11.59,
+     "poll_count": 1
+    },
+    "house-2026-UT-03": {
+     "dem_win_prob": 0.0002,
+     "margin_p50": -29.36,
+     "poll_count": 1
+    },
+    "house-2026-UT-04": {
+     "dem_win_prob": 0.0152,
+     "margin_p50": -17.06,
+     "poll_count": 1
+    },
+    "house-2026-VA-01": {
+     "dem_win_prob": 0.6153,
+     "margin_p50": 1.96,
+     "poll_count": 2
+    },
+    "house-2026-VA-02": {
+     "dem_win_prob": 0.6181,
+     "margin_p50": 2.29,
+     "poll_count": 1
+    },
+    "house-2026-VA-03": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 37.85,
+     "poll_count": 0
+    },
+    "house-2026-VA-04": {
+     "dem_win_prob": 0.9996,
+     "margin_p50": 36.14,
+     "poll_count": 0
+    },
+    "house-2026-VA-05": {
+     "dem_win_prob": 0.2597,
+     "margin_p50": -4.7,
+     "poll_count": 1
+    },
+    "house-2026-VA-06": {
+     "dem_win_prob": 0.0842,
+     "margin_p50": -14.71,
+     "poll_count": 0
+    },
+    "house-2026-VA-07": {
+     "dem_win_prob": 0.8906,
+     "margin_p50": 13.17,
+     "poll_count": 0
+    },
+    "house-2026-VA-08": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 51.81,
+     "poll_count": 0
+    },
+    "house-2026-VA-09": {
+     "dem_win_prob": 0.0002,
+     "margin_p50": -39.25,
+     "poll_count": 0
+    },
+    "house-2026-VA-10": {
+     "dem_win_prob": 0.9385,
+     "margin_p50": 16.79,
+     "poll_count": 0
+    },
+    "house-2026-VA-11": {
+     "dem_win_prob": 0.9997,
+     "margin_p50": 37.77,
+     "poll_count": 0
+    },
+    "house-2026-VT-01": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 37.64,
+     "poll_count": 3
+    },
+    "house-2026-WA-01": {
+     "dem_win_prob": 0.9993,
+     "margin_p50": 34.7,
+     "poll_count": 0
+    },
+    "house-2026-WA-02": {
+     "dem_win_prob": 0.9987,
+     "margin_p50": 31.2,
+     "poll_count": 0
+    },
+    "house-2026-WA-03": {
+     "dem_win_prob": 0.5178,
+     "margin_p50": 0.3,
+     "poll_count": 3
+    },
+    "house-2026-WA-04": {
+     "dem_win_prob": 0.1514,
+     "margin_p50": -11.04,
+     "poll_count": 0
+    },
+    "house-2026-WA-05": {
+     "dem_win_prob": 0.4402,
+     "margin_p50": -1.53,
+     "poll_count": 0
+    },
+    "house-2026-WA-06": {
+     "dem_win_prob": 0.9953,
+     "margin_p50": 26.71,
+     "poll_count": 0
+    },
+    "house-2026-WA-07": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 77.88,
+     "poll_count": 0
+    },
+    "house-2026-WA-08": {
+     "dem_win_prob": 0.9293,
+     "margin_p50": 15.18,
+     "poll_count": 0
+    },
+    "house-2026-WA-09": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 44.6,
+     "poll_count": 0
+    },
+    "house-2026-WA-10": {
+     "dem_win_prob": 0.9922,
+     "margin_p50": 25.56,
+     "poll_count": 0
+    },
+    "house-2026-WI-01": {
+     "dem_win_prob": 0.5062,
+     "margin_p50": 0.1,
+     "poll_count": 2
+    },
+    "house-2026-WI-02": {
+     "dem_win_prob": 0.9999,
+     "margin_p50": 42.71,
+     "poll_count": 0
+    },
+    "house-2026-WI-03": {
+     "dem_win_prob": 0.7703,
+     "margin_p50": 5.63,
+     "poll_count": 1
+    },
+    "house-2026-WI-04": {
+     "dem_win_prob": 1.0,
+     "margin_p50": 53.32,
+     "poll_count": 0
+    },
+    "house-2026-WI-05": {
+     "dem_win_prob": 0.0929,
+     "margin_p50": -14.11,
+     "poll_count": 0
+    },
+    "house-2026-WI-06": {
+     "dem_win_prob": 0.2495,
+     "margin_p50": -7.01,
+     "poll_count": 0
+    },
+    "house-2026-WI-07": {
+     "dem_win_prob": 0.0846,
+     "margin_p50": -14.57,
+     "poll_count": 0
+    },
+    "house-2026-WI-08": {
+     "dem_win_prob": 0.2602,
+     "margin_p50": -6.76,
+     "poll_count": 0
+    },
+    "house-2026-WV-01": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -39.95,
+     "poll_count": 0
+    },
+    "house-2026-WV-02": {
+     "dem_win_prob": 0.0007,
+     "margin_p50": -34.7,
+     "poll_count": 0
+    },
+    "house-2026-WY-01": {
+     "dem_win_prob": 0.0001,
+     "margin_p50": -40.69,
+     "poll_count": 0
+    }
+   }
   }
  ]
 }

@@ -1,7 +1,7 @@
-04:30:28 WARNING midterms.data.results: house: seats fields sum to 433, not 435 -- rejected
-04:30:28 INFO    midterms.data.results: house: no usable seat totals yet at https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
-04:30:28 INFO    midterms.data.results: house: 435 district rows, 433 with a called winner
-04:30:28 INFO    midterms.data.results: house: 433 districts called at 2026 United States House of Representatives elections
+04:18:36 WARNING midterms.data.results: house: seats fields sum to 433, not 435 -- rejected
+04:18:36 INFO    midterms.data.results: house: no usable seat totals yet at https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
+04:18:36 INFO    midterms.data.results: house: 435 district rows, 433 with a called winner
+04:18:36 INFO    midterms.data.results: house: 433 districts called at 2026 United States House of Representatives elections
 ==========================================================================
   SCORING THE HOUSE FORECAST OF 2026-11-03
 ==========================================================================
@@ -12,9 +12,9 @@
   Races (433 scored, 407 called correctly)
     Brier 0.0466   vs coin 0.2500 (skill +81.4%)   vs fundamentals 0.1339 (skill +65.2%)
     log score 0.1624
-    margin error 8.28 pts mean absolute, bias +6.98
-    50% interval covered 43.1% of 346 races
-    90% interval covered 87.6% of 346 races
+    margin error 8.58 pts mean absolute, bias +7.38
+    50% interval covered 42.3% of 414 races
+    90% interval covered 85.0% of 414 races
 
     Reliability (predicted vs actual, by bucket):
       0%-5%  n=76   predicted 0.7%  actual 0.0%

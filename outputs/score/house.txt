@@ -1,24 +1,37 @@
-04:18:36 WARNING midterms.data.results: house: seats fields sum to 433, not 435 -- rejected
-04:18:36 INFO    midterms.data.results: house: no usable seat totals yet at https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
-04:18:36 INFO    midterms.data.results: house: 435 district rows, 433 with a called winner
-04:18:36 INFO    midterms.data.results: house: 433 districts called at 2026 United States House of Representatives elections
+02:58:54 INFO    midterms.data.results: house: 435 district rows, 435 with a called winner
+02:58:54 INFO    midterms.data.results: house: 435 districts called at 2026 United States House of Representatives elections
 ==========================================================================
   SCORING THE HOUSE FORECAST OF 2026-11-03
 ==========================================================================
-  433 races called so far; no chamber total published yet, so only the races are scored.
+  Result: D 260, R 175, I 0 (via infobox `seats`); 435 races called
+  Source: https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections
 
-  Chamber: no published total yet, so not scored.
+  Chamber
+    actual 260 seats against a median of 249 (+11)
+    inside the 90% interval: True   inside the 50%: True
+    the result sits at the 62.2% point of the predicted distribution
+    probability given to the side that won: 81.2%   Brier 0.0355
 
-  Races (433 scored, 407 called correctly)
-    Brier 0.0466   vs coin 0.2500 (skill +81.4%)   vs fundamentals 0.1339 (skill +65.2%)
-    log score 0.1624
+  Against the other forecasters (their last published number):
+    50+1            2026-10-25  P(D)=99.0%  Brier 0.0001
+    The Economist   2026-04-29  P(D)=97.9%  Brier 0.0004
+    Silver Bulletin 2026-10-09  P(D)=94.0%  Brier 0.0036
+    ElectIt         2026-10-25  P(D)=93.0%  Brier 0.0049
+    Poliwave        2026-10-25  P(D)=88.0%  Brier 0.0144
+    DDHQ            2026-10-24  P(D)=80.0%  Brier 0.0400
+    Lower is better. One election barely separates these -- a confident
+    forecast wins whenever it is right, which is what confident means.
+
+  Races (435 scored, 409 called correctly)
+    Brier 0.0464   vs coin 0.2500 (skill +81.4%)   vs fundamentals 0.1333 (skill +65.2%)
+    log score 0.1618
     margin error 8.58 pts mean absolute, bias +7.38
     50% interval covered 42.3% of 414 races
     90% interval covered 85.0% of 414 races
 
     Reliability (predicted vs actual, by bucket):
-      0%-5%  n=76   predicted 0.7%  actual 0.0%
-      5%-15%  n=46   predicted 10.1%  actual 4.3%
+      0%-5%  n=77   predicted 0.7%  actual 0.0%
+      5%-15%  n=47   predicted 10.0%  actual 4.3%
       15%-25%  n=20   predicted 19.0%  actual 10.0%
       25%-35%  n=24   predicted 29.5%  actual 29.2%
       35%-45%  n=16   predicted 39.6%  actual 18.8%

@@ -1,5 +1,5 @@
-02:58:54 INFO    midterms.data.results: house: 435 district rows, 435 with a called winner
-02:58:54 INFO    midterms.data.results: house: 435 districts called at 2026 United States House of Representatives elections
+02:36:55 INFO    midterms.data.results: house: 435 district rows, 435 with a called winner
+02:36:55 INFO    midterms.data.results: house: 435 districts called at 2026 United States House of Representatives elections
 ==========================================================================
   SCORING THE HOUSE FORECAST OF 2026-11-03
 ==========================================================================
@@ -26,8 +26,8 @@
     Brier 0.0464   vs coin 0.2500 (skill +81.4%)   vs fundamentals 0.1333 (skill +65.2%)
     log score 0.1618
     margin error 8.58 pts mean absolute, bias +7.38
-    50% interval covered 42.3% of 414 races
-    90% interval covered 85.0% of 414 races
+    50% interval covered 42.3% of 416 races
+    90% interval covered 85.1% of 416 races
 
     Reliability (predicted vs actual, by bucket):
       0%-5%  n=77   predicted 0.7%  actual 0.0%

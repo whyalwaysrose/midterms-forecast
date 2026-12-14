@@ -2,6 +2,18 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-14
+
+No new polling since 2026-12-13. Democratic chances of Senate control hold at 74.6%.
+
+**Races that moved** (2 of 35):
+
+  - **Montana** — Democratic win probability 15.9% → 17.1% (+1.2 pts); projected margin R+9.9 → R+9.8 (+0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+  - **Kentucky** — Democratic win probability 3.4% → 3.3% (-0.1 pts); projected margin R+18.0 → R+18.4 (-0.4). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-12-13
 
 No new polling since 2026-12-12. Democratic chances of Senate control hold at 74.7%.

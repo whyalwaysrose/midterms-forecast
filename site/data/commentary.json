@@ -2,6 +2,51 @@
  "schema_version": 2,
  "entries": [
   {
+   "run_date": "2026-12-14",
+   "previous_run_date": "2026-12-13",
+   "headline": "No new polling since 2026-12-13. Democratic chances of Senate control hold at 74.6%.",
+   "body": [
+    "**Races that moved** (2 of 35):",
+    "",
+    "  - **Montana** \u2014 Democratic win probability 15.9% \u2192 17.1% (+1.2 pts); projected margin R+9.9 \u2192 R+9.8 (+0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.",
+    "",
+    "  - **Kentucky** \u2014 Democratic win probability 3.4% \u2192 3.3% (-0.1 pts); projected margin R+18.0 \u2192 R+18.4 (-0.4). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.",
+    ""
+   ],
+   "new_poll_count": 0,
+   "race_changes": [
+    {
+     "race_id": "senate-2026-MT",
+     "name": "Montana",
+     "prob_before": 0.1593,
+     "prob_after": 0.1712,
+     "prob_delta": 0.011899999999999994,
+     "margin_before": -9.92,
+     "margin_after": -9.77,
+     "margin_delta": 0.15000000000000036,
+     "new_poll_count": 0,
+     "new_polls": [],
+     "newly_usable_count": 0,
+     "newly_usable": []
+    },
+    {
+     "race_id": "senate-2026-KY",
+     "name": "Kentucky",
+     "prob_before": 0.0336,
+     "prob_after": 0.033,
+     "prob_delta": -0.0005999999999999964,
+     "margin_before": -17.98,
+     "margin_after": -18.37,
+     "margin_delta": -0.39000000000000057,
+     "new_poll_count": 0,
+     "new_polls": [],
+     "newly_usable_count": 0,
+     "newly_usable": []
+    }
+   ],
+   "markdown": "## 2026-12-14\n\nNo new polling since 2026-12-13. Democratic chances of Senate control hold at 74.6%.\n\n**Races that moved** (2 of 35):\n\n  - **Montana** \u2014 Democratic win probability 15.9% \u2192 17.1% (+1.2 pts); projected margin R+9.9 \u2192 R+9.8 (+0.2). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.\n\n  - **Kentucky** \u2014 Democratic win probability 3.4% \u2192 3.3% (-0.1 pts); projected margin R+18.0 \u2192 R+18.4 (-0.4). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.\n"
+  },
+  {
    "run_date": "2026-12-13",
    "previous_run_date": "2026-12-12",
    "headline": "No new polling since 2026-12-12. Democratic chances of Senate control hold at 74.7%.",

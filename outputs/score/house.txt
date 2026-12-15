@@ -1,5 +1,5 @@
-02:36:55 INFO    midterms.data.results: house: 435 district rows, 435 with a called winner
-02:36:55 INFO    midterms.data.results: house: 435 districts called at 2026 United States House of Representatives elections
+08:34:49 INFO    midterms.data.results: house: 435 district rows, 435 with a called winner
+08:34:49 INFO    midterms.data.results: house: 435 districts called at 2026 United States House of Representatives elections
 ==========================================================================
   SCORING THE HOUSE FORECAST OF 2026-11-03
 ==========================================================================

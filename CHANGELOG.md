@@ -2,6 +2,14 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-16
+
+No new polling since 2026-12-15. Democratic chances of Senate control hold at 74.7%.
+
+No individual race moved enough to be worth reporting.
+
+---
+
 ## 2026-12-15
 
 No new polling since 2026-12-14. Democratic chances of Senate control hold at 74.7%.

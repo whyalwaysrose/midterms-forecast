@@ -1,12 +1,12 @@
 {
  "schema_version": 5,
  "model_fingerprint": "d054cd323ebb",
- "run_date": "2026-12-15",
- "generated_at": "2026-12-15T08:18:46+00:00",
+ "run_date": "2026-12-16",
+ "generated_at": "2026-12-16T04:58:00+00:00",
  "cycle": 2026,
  "chamber": "senate",
  "election_date": "2026-11-03",
- "days_to_election": -42,
+ "days_to_election": -43,
  "data_source": {
   "name": "VoteHub Polling API",
   "url": "https://votehub.com/polls/api/",
@@ -18544,7 +18544,7 @@
  "markets": {
   "source": "Polymarket",
   "source_url": "https://polymarket.com",
-  "fetched_at": "2026-12-15T08:17:18+00:00",
+  "fetched_at": "2026-12-16T04:56:36+00:00",
   "note": "Shown for contrast only. Market prices are never an input to this model: traders read forecasts, so using them would be circular.",
   "events": [
    {
@@ -18689,11 +18689,11 @@
   "n_pollsters": 141,
   "rejections": {
    "primary subject": 60,
-   "older than max_age_days": 232,
+   "older than max_age_days": 233,
    "no single D-vs-R matchup": 38,
    "pollster banned by 538: Big Data Poll": 30,
    "pollster banned by this project: Wedgewood Polls": 6,
-   "repeat readings of a survey already counted": 84
+   "repeat readings of a survey already counted": 83
   },
   "unknown_candidates": {
    "senate-2026-OH": [

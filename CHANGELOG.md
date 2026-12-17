@@ -2,6 +2,16 @@
 
 Automatically generated after each model run. Newest entries first.
 
+## 2026-12-17
+
+No new polling since 2026-12-16. Democratic chances of Senate control hold at 74.6%.
+
+**Races that moved** (1 of 35):
+
+  - **Idaho** — Democratic win probability 3.0% → 3.0% (-0.1 pts); projected margin R+14.3 → R+14.6 (-0.3). No new polls in this race; the move comes from the national environment and from correlated movement in similar states.
+
+---
+
 ## 2026-12-16
 
 No new polling since 2026-12-15. Democratic chances of Senate control hold at 74.7%.

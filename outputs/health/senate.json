@@ -1,13 +1,13 @@
 {
  "chamber": "senate",
- "run_date": "2026-12-16",
+ "run_date": "2026-12-17",
  "ok": true,
  "metrics": {
   "races_total": 35,
   "races_with_polls": 24,
   "races_blocked_by_roster": 2,
   "race_polls": 338,
-  "national_polls": 354,
+  "national_polls": 352,
   "feed_records": {
    "us-senator": 580,
    "us-representative": 0,
@@ -16,7 +16,7 @@
   },
   "rejections": {
    "primary subject": 60,
-   "older than max_age_days": 233,
+   "older than max_age_days": 235,
    "no single D-vs-R matchup": 38,
    "pollster banned by 538: Big Data Poll": 30,
    "pollster banned by this project: Wedgewood Polls": 6,
